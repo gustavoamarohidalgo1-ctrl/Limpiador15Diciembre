@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>es</string>
+	<key>CFBundleDisplayName</key>
+	<string>LimpiadorMac</string>
+	<key>CFBundleExecutable</key>
+	<string>LimpiadorMac</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.gustavo.LimpiadorMac</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>LimpiadorMac</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.18.0</string>
+	<key>CFBundleVersion</key>
+	<string>30</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>LimpiadorMac utiliza automatización de macOS para solicitar tu contraseña de administrador cuando confirmas una limpieza del sistema u optimización de apps.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>LimpiadorMac revisa el Escritorio para encontrar compilaciones de proyectos, instaladores y archivos grandes.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>LimpiadorMac revisa Documentos para encontrar archivos grandes y duplicados.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>LimpiadorMac revisa Descargas para encontrar instaladores y archivos que ya no usas.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+</dict>
+</plist>

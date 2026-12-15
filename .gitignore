@@ -1,0 +1,9 @@
+.build/
+LimpiadorMac.app/
+LimpiadorMac.nueva.app/
+LimpiadorMac.app.vieja/
+.DS_Store
+
+# Informes locales con rutas e inventarios del equipo
+/ANALISIS-*.md
+/BASURA-*.md
